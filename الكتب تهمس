@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>أحيانًا الكتب تهمس</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{
+      margin:0;
+      font-family:"Amiri","Tahoma",serif;
+      background:#0f1220;
+      color:#f2f2f2;
+      line-height:1.9;
+    }
+    header{
+      text-align:center;
+      padding:80px 20px;
+      background:linear-gradient(135deg,#14172e,#0f1220);
+    }
+    header h1{
+      font-size:44px;
+      margin-bottom:15px;
+    }
+    header p{
+      font-size:18px;
+      opacity:.9;
+    }
+    section{
+      max-width:820px;
+      margin:auto;
+      padding:55px 20px;
+    }
+    h2{
+      color:#cfcfff;
+      margin-bottom:15px;
+    }
+    .box{
+      background:#1a1d35;
+      padding:30px;
+      border-radius:12px;
+      margin-top:20px;
+    }
+    #welcome{
+      font-size:20px;
+      color:#fff;
+      margin-top:25px;
+    }
+    input, textarea{
+      width:100%;
+      padding:12px;
+      margin-top:12px;
+      border:none;
+      border-radius:6px;
+      font-size:15px;
+    }
+    textarea{min-height:130px;}
+    button{
+      margin-top:18px;
+      padding:12px 28px;
+      background:#6b6eff;
+      color:#fff;
+      border:none;
+      border-radius:6px;
+      font-size:16px;
+      cursor:pointer;
+    }
+    button:hover{background:#585cff;}
+    footer{
+      text-align:center;
+      padding:25px;
+      opacity:.6;
+      font-size:14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>أحيانًا الكتب تهمس</h1>
+  <p>مساحة هادئة للكتابة المشتركة وصناعة الحكايات</p>
+  <div id="welcome"></div>
+</header>
+
+<section>
+  <h2>عن المشروع</h2>
+  <div class="box">
+    ليست كل القصص تُقال بصوتٍ مرتفع،  
+    بعضُها يُكتب في هدوء،  
+    بين شخصين يؤمنان أن الكلمات  
+    قد تكون أصدق حين لا تُجبر على الصراخ.  
+    <br><br>
+    هذا الموقع محاولة بسيطة  
+    لخلق مساحة آمنة للخيال،  
+    حيث تبدأ الرواية من فكرة  
+    وتنمو بالحوار، والتفكير، والمشاركة.
+  </div>
+</section>
+
+<section>
+  <h2>فكرة الرواية</h2>
+  <div class="box">
+    النوع: غموض / اجتماعي  
+    <br><br>
+    تدور الأحداث حول شخصيات  
+    لكلٍ منها جانب خفي،  
+    ماضٍ لا يُحكى بسهولة،  
+    وأسئلة تبحث عن إجابة.  
+    <br><br>
+    مع كل فصل،  
+    لا تُقال الحقيقة مباشرة…  
+    بل تقترب شيئًا فشيئًا،  
+    كهمسٍ خافت بين السطور.
+  </div>
+</section>
+
+<section>
+  <h2>لماذا المشاركة؟</h2>
+  <div class="box">
+    لأن بعض الأفكار تصبح أجمل  
+    حين تُرى من زاويتين،  
+    ولأن الكتابة ليست منافسة،  
+    بل رحلة مشتركة  
+    يصنعها شخصان يؤمنان بالقصة.
+  </div>
+</section>
+
+<section>
+  <h2>تواصل</h2>
+  <div class="box">
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="الاسم">
+      <input type="text" id="contact" placeholder="وسيلة تواصل">
+      <textarea id="message" placeholder="أفكارك، أو ما تشعرين أنه يستحق أن يُكتب"></textarea>
+      <button type="button" onclick="submitForm()">إرسال</button>
+    </form>
+    <p style="margin-top:12px;font-size:13px;opacity:.7">
+      *الرسائل هنا تُقرأ باهتمام واحترام، ولا تُستخدم إلا لهذا المشروع.
+    </p>
+  </div>
+</section>
+
+<footer>
+  © أحيانًا الكتب تهمس
+</footer>
+
+<script>
+  // رسالة ترحيب باسمها
+  const name = prompt("مرحبًا ✨\nيسعدني وجودك هنا\nما اسمك؟");
+  if(name){
+    document.getElementById("welcome").innerText =
+      "أهلًا بكِ يا " + name + " 🌙\nسعيد لأنكِ هنا بين الكلمات.";
+  }
+
+  // إرسال النموذج → صفحة سرية
+  function submitForm(){
+    const n = document.getElementById("name").value;
+    const c = document.getElementById("contact").value;
+    const m = document.getElementById("message").value;
+    if(n && c && m){
+      alert("شكرًا لك! 🌟\nستنتقلين الآن إلى مساحة سرية للخيال.");
+      window.location.href = "secret.html";
+    } else {
+      alert("من فضلك املئي كل الحقول أولاً.");
+    }
+  }
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مساحة سرية - أحيانًا الكتب تهمس</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{
+      margin:0;
+      font-family:"Amiri","Tahoma",serif;
+      background:#14172e;
+      color:#f2f2f2;
+      line-height:1.9;
+      padding:40px 20px;
+    }
+    h1{
+      text-align:center;
+      font-size:42px;
+      margin-bottom:20px;
+    }
+    .box{
+      background:#1a1d35;
+      padding:30px;
+      border-radius:12px;
+      max-width:800px;
+      margin:auto;
+    }
+    p{
+      margin-bottom:15px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>مرحبا بكِ في المساحة السرية 🌙</h1>
+<div class="box">
+  <p>شكرًا لكِ على اهتمامك بالمشاركة ✨</p>
+  <p>هذه مساحة سرية للخيال، حيث يمكننا معًا بناء الشخصيات والأحداث،  
+  دون أي ضغوط، ودون أن نُجبر الكلمات على شيء سوى أن تهمس بهدوء بين السطور.</p>
+  <p>أحيانًا الكلمات تقول أكثر حين تُهمس،  
+  فلنرى إلى أين يأخذنا الخيال معًا…</p>
+</div>
+
+</body>
+</html>
